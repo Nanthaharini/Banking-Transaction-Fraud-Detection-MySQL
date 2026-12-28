@@ -1,0 +1,7 @@
+"alert_id";"transaction_id";"alert_type";"risk_level";"alert_status";"detected_at";"reviewed_at";"resolution_notes"
+1;11;"Unusually High Transaction";"High";"Open";"2026-12-27 19:48:50";"";"Transaction amount exceeds normal spending pattern"
+2;12;"Large Value Transaction";"Critical";"Under Review";"2026-12-27 19:48:50";"";"High value online payment requires verification"
+3;13;"Unusual ATM Withdrawal";"High";"Open";"2026-12-27 19:48:50";"";"Large ATM withdrawal detected"
+4;14;"Unusual Transaction Time";"High";"Under Review";"2026-12-27 19:48:50";"";"Transaction occurred during unusual hours"
+5;15;"Suspicious Payment Pattern";"Medium";"Open";"2026-12-27 19:48:50";"";"Payment requires additional verification"
+6;19;"Unusual Late Night Payment";"High";"Open";"2026-12-27 19:48:50";"";"High value transaction detected during late hours"
