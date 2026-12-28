@@ -1,0 +1,4 @@
+transaction_type,total_transactions,total_amount,average_amount
+Payment,15,334449.00,22296.600000
+Withdrawal,4,78000.00,19500.000000
+Deposit,1,10000.00,10000.000000
