@@ -1,0 +1,6 @@
+transaction_id,account_id,amount,transaction_date,transaction_channel,city,transaction_status
+11,1,45000.00,"2026-12-05 02:15:00",Online,Bangalore,Success
+12,2,75000.00,"2026-12-05 02:20:00",Online,Mumbai,Success
+13,3,50000.00,"2026-12-05 03:00:00",ATM,Delhi,Success
+14,4,95000.00,"2026-12-06 01:30:00",Online,Chennai,Success
+15,5,35000.00,"2026-12-06 02:00:00",UPI,Coimbatore,Success
