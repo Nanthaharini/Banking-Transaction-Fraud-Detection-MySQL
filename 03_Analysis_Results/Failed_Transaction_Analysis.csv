@@ -1,0 +1,2 @@
+transaction_id,account_id,amount,transaction_date,transaction_channel,city,transaction_status
+16,6,1800.00,"2026-12-07 10:00:00",Online,Bangalore,Failed
